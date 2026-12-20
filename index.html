@@ -35,12 +35,19 @@
       box-shadow: 0 8px 24px rgba(2, 132, 199, 0.08);
     }
 
+    /* Photo de couverture 100% claire et normale */
+    .cover-img {
+      width: 100%;
+      height: auto;
+      max-height: 420px;
+      object-fit: cover;
+      display: block;
+    }
+
     .hero {
-      background:
-        linear-gradient(135deg, rgba(2, 132, 199, 0.78), rgba(56, 189, 248, 0.72)),
-        url('IMG-20261111-WA0002.jpg') center/cover no-repeat;
+      background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu-ciel));
       color: var(--blanc);
-      padding: 64px 32px;
+      padding: 36px 28px;
       text-align: center;
     }
 
@@ -54,22 +61,20 @@
       text-transform: uppercase;
       padding: 5px 14px;
       border-radius: 999px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .hero h1 {
-      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
       line-height: 1.2;
-      margin-bottom: 12px;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      margin-bottom: 10px;
     }
 
     .hero p {
-      font-size: 1.05rem;
-      opacity: 0.98;
+      font-size: 1.02rem;
+      opacity: 0.96;
       max-width: 520px;
-      margin: 0 auto 28px;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+      margin: 0 auto 24px;
     }
 
     .btn-postuler {
@@ -198,6 +203,8 @@
 <body>
 
   <div class="container">
+    <img src="IMG-20261111-WA0002.jpg" alt="Collège Mixte Durancil Jules" class="cover-img">
+
     <div class="hero">
       <div class="badge">Inscriptions ouvertes</div>
       <h1>Collège Mixte Durancil Jules</h1>
