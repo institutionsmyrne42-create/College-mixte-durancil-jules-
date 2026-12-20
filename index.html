@@ -35,16 +35,19 @@
       box-shadow: 0 8px 24px rgba(2, 132, 199, 0.08);
     }
 
+    /* Bannière avec photo de couverture + léger voile bleu */
     .hero {
-      background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu-ciel));
+      background:
+        linear-gradient(135deg, rgba(2, 132, 199, 0.78), rgba(56, 189, 248, 0.72)),
+        url('couverture.jpg') center/cover no-repeat;
       color: var(--blanc);
-      padding: 48px 32px;
+      padding: 64px 32px;
       text-align: center;
     }
 
     .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.25);
       color: var(--blanc);
       font-size: 0.78rem;
       font-weight: 600;
@@ -59,13 +62,15 @@
       font-size: clamp(1.8rem, 4vw, 2.4rem);
       line-height: 1.2;
       margin-bottom: 12px;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
     }
 
     .hero p {
       font-size: 1.05rem;
-      opacity: 0.95;
+      opacity: 0.98;
       max-width: 520px;
       margin: 0 auto 28px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
     }
 
     .btn-postuler {
